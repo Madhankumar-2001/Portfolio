@@ -4,7 +4,7 @@
 //  To add something: copy one line, paste it below the last one, change it.
 // ============================================================
 window.SITE = {
-  name: "Madhankumar M C",
+  name: "Madhankumar M C M K",
   headline: "IAM Technical Consultant at Aquera",
   photo: "Madhan.jpeg",
   resume: "https://drive.google.com/file/d/1bFxPKytWaG4SXLu3SqPpEGOEF8_oQTus/view?usp=sharing",
