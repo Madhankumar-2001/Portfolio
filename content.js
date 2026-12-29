@@ -7,7 +7,7 @@ window.SITE = {
   name: "Madhankumar M C",
   headline: "IAM Technical Consultant at Aquera",
   photo: "Madhan.jpeg",
-  resume: "https://drive.google.com/file/d/1bFxPKytWaG4SXLu3SqPpEGOEF8_oQTus/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1ODdmnhqpZlkeOwJygvIwo_8QxhOk57Qt/view?usp=sharing",
   email: "mcmadhankumarmca@gmail.com",
   phone: "+91 95781 88171",
   github: "https://github.com/Madhankumar-2001/",
